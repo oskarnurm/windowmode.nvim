@@ -1,4 +1,4 @@
--- windowmode.nvim/lua/windowmode/init.lua
+-- win.nvim/lua/win/init.lua
 local M = {}
 
 M.start = function()
