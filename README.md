@@ -1,2 +1,1 @@
-# windowmode.nvim
-A small windowmode plugin for Neovim
+# A win is a win

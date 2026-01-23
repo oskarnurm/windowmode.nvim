@@ -1,4 +1,3 @@
--- win.nvim/lua/win/init.lua
 local M = {}
 
 M.start = function()
